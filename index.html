@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>聚力集采·共赢未来 | 航空标准件集中采购及服务框架协议签约仪式</title>
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@400;600;700;900&family=Noto+Sans+SC:wght@300;400;500;700&display=swap">
+<style>
+  :root{
+    --gold:#E3C68F;
+    --gold-deep:#C9A063;
+    --ink:#040A18;
+    --ink-2:#071229;
+    --ink-3:#0B1B3A;
+    --text:#EAF1FC;
+    --muted:#9DB0CB;
+    --line:rgba(227,198,143,.28);
+  }
+  *{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
+  html,body{width:100%;}
+  body{
+    background:#02060F;
+    color:var(--text);
+    font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+    -webkit-font-smoothing:antialiased;
+    display:flex;
+    justify-content:center;
+    overflow-x:hidden;
+  }
+  /* 桌面端：手机画幅居中 */
+  .stage{
+    position:relative;
+    width:100%;
+    max-width:480px;
+    min-height:100vh;
+    background:var(--ink);
+    overflow:hidden;
+    box-shadow:0 0 80px rgba(0,0,0,.8);
+  }
+  @media (min-width:520px){
+    .stage{margin:0 auto;box-shadow:0 0 120px rgba(0,0,0,.9);}
+  }
+
+  /* ===== 通用文字 ===== */
+  .serif{font-family:"Noto Serif SC","Songti SC",serif;}
+  .sec{
+    position:relative;
+    padding:78px 34px 74px;
+    overflow:hidden;
+  }
+  .kicker{
+    font-size:11px;
+    letter-spacing:.42em;
+    color:var(--gold);
+    text-transform:uppercase;
+    font-weight:500;
+    opacity:.9;
+  }
+  .sec-title{
+    font-family:"Noto Serif SC",serif;
+    font-size:23px;
+    font-weight:700;
+    letter-spacing:.14em;
+    margin-top:12px;
+    color:#fff;
+  }
+  .sec-title small{
+    display:block;
+    font-family:"Noto Sans SC",sans-serif;
+    font-size:10px;
+    font-weight:400;
+    letter-spacing:.3em;
+    color:var(--muted);
+    margin-top:8px;
+  }
+  .hair{
+    width:44px;height:1px;background:linear-gradient(90deg,var(--gold),transparent);
+    margin:18px 0 26px;
+  }
+
+  /* ===== 封面 ===== */
+  .hero{
+    position:relative;
+    min-height:100svh;
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+    align-items:center;
+    text-align:center;
+    padding:calc(14vh + env(safe-area-inset-top)) 26px calc(30px + env(safe-area-inset-bottom));
+    overflow:hidden;
+  }
+  .hero-bg{
+    position:absolute;inset:0;
+    background-image:url("assets/bg.jpg");
+    background-size:cover;
+    background-position:center 42%;
+    transform:scale(1.06);
+    animation:kenburns 22s ease-out forwards;
+  }
+  @keyframes kenburns{from{transform:scale(1.14)}to{transform:scale(1.02)}}
+  .hero-veil{
+    position:absolute;inset:0;
+    background:
+      radial-gradient(110% 46% at 50% 22%, rgba(3,9,22,.80), rgba(4,10,24,.18) 72%, rgba(4,10,24,0) 100%),
+      linear-gradient(180deg, rgba(3,9,22,.80) 0%, rgba(3,9,22,.42) 26%, rgba(3,9,22,.16) 46%, rgba(3,9,22,.34) 68%, rgba(3,9,22,.90) 90%, #040A18 98%, #040A18 100%);
+  }
+  .hero-inner{position:relative;z-index:2;width:100%;display:flex;flex-direction:column;align-items:center;}
+  .hero-top{gap:14px;}
+  .badge{
+    display:inline-flex;align-items:center;gap:9px;
+    border:1px solid var(--line);
+    border-radius:999px;
+    padding:6px 16px;
+    font-size:10.5px;letter-spacing:.34em;
+    color:#F2E4C8;
+    background:rgba(6,14,32,.42);
+    backdrop-filter:blur(6px);
+  }
+  .badge i{width:5px;height:5px;border-radius:50%;background:var(--gold);box-shadow:0 0 10px var(--gold);display:block;}
+
+  .slogan{
+    margin:26px 0 0;
+    font-family:"Noto Serif SC",serif;
+    font-weight:900;
+    font-size:clamp(34px,10.6vw,48px);
+    letter-spacing:.14em;
+    line-height:1.34;
+    text-indent:.14em;
+    background:linear-gradient(180deg,#FFFFFF 0%,#F8EDD6 34%,#D2AC68 100%);
+    -webkit-background-clip:text;background-clip:text;
+    color:transparent;
+    filter:drop-shadow(0 8px 26px rgba(0,0,0,.6));
+  }
+  .slogan span{display:block;}
+  .slogan-line{
+    display:flex;align-items:center;gap:12px;
+    margin:20px 0 0;
+    width:100%;max-width:250px;
+  }
+  .slogan-line i{flex:1;height:1px;background:linear-gradient(90deg,transparent,rgba(227,198,143,.7),transparent);}
+  .slogan-line b{width:6px;height:6px;border:1px solid var(--gold);transform:rotate(45deg);display:block;}
+
+  .event-title{
+    margin-top:24px;
+    font-family:"Noto Serif SC",serif;
+    font-weight:600;
+    font-size:clamp(16px,4.6vw,20px);
+    line-height:1.9;
+    letter-spacing:.1em;
+    color:#F3F7FF;
+    text-shadow:0 2px 18px rgba(0,0,0,.75);
+  }
+  .event-meta{
+    margin-top:24px;
+    display:inline-flex;align-items:center;
+    padding:8px 4px;
+    border:1px solid rgba(227,198,143,.26);
+    border-radius:999px;
+    background:rgba(4,10,24,.34);
+    backdrop-filter:blur(4px);
+    font-size:12px;letter-spacing:.2em;color:#E8EFFB;
+    text-shadow:0 1px 10px rgba(0,0,0,.6);
+  }
+  .event-meta span{padding:0 13px;position:relative;}
+  .event-meta span+span::before{
+    content:"";position:absolute;left:0;top:50%;transform:translateY(-50%);
+    width:1px;height:11px;background:rgba(227,198,143,.55);
+  }
+  .hero-foot{position:relative;z-index:2;text-align:center;}
+  .scroll-hint{
+    display:flex;flex-direction:column;align-items:center;gap:8px;
+    font-size:10px;letter-spacing:.3em;color:rgba(227,198,143,.85);
+  }
+  .scroll-hint em{
+    display:block;width:1px;height:34px;
+    background:linear-gradient(180deg,var(--gold),transparent);
+    animation:drop 1.9s ease-in-out infinite;
+  }
+  @keyframes drop{0%{transform:scaleY(.25);transform-origin:top;opacity:.2}50%{transform:scaleY(1);transform-origin:top;opacity:1}100%{transform:scaleY(.25);transform-origin:top;opacity:.2}}
+
+  /* ===== 邀请正文 ===== */
+  .letter{
+    background:
+      radial-gradient(90% 50% at 50% 0%, rgba(30,74,150,.34), transparent 70%),
+      linear-gradient(180deg,#040A18 0%,#061229 55%,#07142C 100%);
+  }
+  .letter::after{
+    content:"";position:absolute;left:50%;top:0;transform:translateX(-50%);
+    width:60%;height:1px;
+    background:linear-gradient(90deg,transparent,rgba(227,198,143,.45),transparent);
+  }
+  .letter .watermark{
+    position:absolute;right:-40px;top:24px;
+    font-family:"Noto Serif SC",serif;font-size:120px;font-weight:900;
+    color:rgba(227,198,143,.045);letter-spacing:.06em;line-height:1;pointer-events:none;
+  }
+  .letter-body{
+    position:relative;
+    font-size:14.5px;
+    line-height:2.25;
+    color:#D8E3F5;
+    font-weight:300;
+    letter-spacing:.03em;
+    text-align:justify;
+  }
+  .letter-body p+p{margin-top:14px;}
+  .letter-body .lead{color:#EAF1FC;}
+  .letter-body strong{color:var(--gold);font-weight:500;}
+  .sign{
+    margin-top:34px;
+    text-align:right;
+    font-family:"Noto Serif SC",serif;
+    font-size:13.5px;
+    line-height:2;
+    color:#BFD0E8;
+    letter-spacing:.08em;
+  }
+  .sign b{display:block;color:#F1E4C9;font-weight:600;}
+
+  /* ===== 议程 ===== */
+  .agenda{
+    background:
+      radial-gradient(80% 40% at 100% 0%, rgba(227,198,143,.09), transparent 60%),
+      linear-gradient(180deg,#07142C 0%,#040B1C 100%);
+  }
+  .timeline{position:relative;padding-left:26px;margin-top:4px;}
+  .timeline::before{
+    content:"";position:absolute;left:3px;top:8px;bottom:8px;width:1px;
+    background:linear-gradient(180deg,rgba(227,198,143,.75),rgba(227,198,143,.12));
+  }
+  .tl-item{position:relative;padding:0 0 34px 0;}
+  .tl-item:last-child{padding-bottom:0;}
+  .tl-dot{
+    position:absolute;left:-26px;top:6px;width:7px;height:7px;
+    border:1px solid var(--gold);background:#07142C;
+    transform:rotate(45deg);
+    box-shadow:0 0 0 4px rgba(7,20,44,.9),0 0 16px rgba(227,198,143,.5);
+  }
+  .tl-time{
+    font-family:"Noto Serif SC",serif;
+    font-size:22px;font-weight:700;letter-spacing:.06em;
+    color:#F5E7C8;
+  }
+  .tl-time small{font-size:11px;letter-spacing:.2em;color:var(--gold);margin-left:8px;font-weight:400;font-family:"Noto Sans SC",sans-serif;}
+  .tl-name{
+    margin-top:8px;font-size:14.5px;letter-spacing:.14em;color:#DCE7F8;font-weight:400;
+  }
+  .tl-desc{margin-top:6px;font-size:12px;line-height:1.9;color:var(--muted);letter-spacing:.04em;}
+
+  /* ===== 参会指引 ===== */
+  .info{
+    background:
+      radial-gradient(70% 34% at 0% 4%, rgba(30,74,150,.28), transparent 65%),
+      linear-gradient(180deg,#040B1C 0%,#061229 60%,#040A18 100%);
+  }
+  .info-list{display:flex;flex-direction:column;}
+  .info-row{
+    display:flex;gap:14px;
+    padding:17px 0;
+    border-bottom:1px solid rgba(227,198,143,.12);
+  }
+  .info-row:last-child{border-bottom:0;padding-bottom:0;}
+  .info-k{
+    flex:0 0 58px;
+    font-size:11.5px;letter-spacing:.1em;color:var(--gold);
+    padding-top:2px;line-height:1.8;
+  }
+  .info-v{
+    flex:1;
+    font-size:12.5px;line-height:1.95;color:#CBD9EB;
+    font-weight:300;letter-spacing:.02em;
+  }
+  .info-v b{
+    display:block;font-size:13.5px;font-weight:500;color:#F2F6FF;
+    letter-spacing:.04em;margin-bottom:3px;
+  }
+  .info-v .dim{color:var(--muted);}
+  .weather{
+    display:inline-flex;align-items:center;gap:8px;
+    padding:4px 10px 4px 8px;margin-top:2px;
+    border:1px solid rgba(227,198,143,.26);border-radius:999px;
+    background:rgba(227,198,143,.07);
+    font-size:11.5px;color:#EBD9B4;letter-spacing:.04em;
+  }
+  .weather svg{width:14px;height:14px;flex:none;}
+  .contact{
+    display:flex;align-items:center;gap:9px;
+    text-decoration:none;color:#EAF1FC;
+    font-size:13px;letter-spacing:.02em;
+    padding:5px 0;
+  }
+  .contact svg{width:13px;height:13px;flex:none;opacity:.85;}
+  .contact .cname{color:#CBD9EB;min-width:50px;}
+  .contact .cphone{
+    font-family:"Noto Serif SC",serif;
+    font-size:13.5px;color:#F1E4C9;letter-spacing:.06em;
+  }
+
+  /* ===== 入园提示 ===== */
+  .notice{
+    background:linear-gradient(180deg,#040B1C 0%,#061229 100%);
+    padding-top:0;
+  }
+  .notice-card{
+    position:relative;
+    border:1px solid var(--line);
+    border-radius:4px;
+    padding:24px 20px 22px;
+    background:linear-gradient(160deg,rgba(227,198,143,.075),rgba(255,255,255,.015));
+    overflow:hidden;
+  }
+  .notice-card::before,.notice-card::after{
+    content:"";position:absolute;width:16px;height:16px;border:1px solid rgba(227,198,143,.65);
+  }
+  .notice-card::before{left:-1px;top:-1px;border-right:0;border-bottom:0;}
+  .notice-card::after{right:-1px;bottom:-1px;border-left:0;border-top:0;}
+  .notice-head{
+    display:flex;align-items:center;gap:9px;
+    font-family:"Noto Serif SC",serif;font-size:14px;font-weight:600;
+    letter-spacing:.16em;color:#F1E4C9;
+  }
+  .notice-head i{
+    width:16px;height:16px;border:1px solid var(--gold);border-radius:50%;
+    display:inline-flex;align-items:center;justify-content:center;
+    font-size:10px;font-style:normal;color:var(--gold);font-family:sans-serif;
+  }
+  .notice-body{
+    margin-top:12px;font-size:12.5px;line-height:2.05;color:#C8D6EA;
+    letter-spacing:.04em;font-weight:300;text-align:justify;
+  }
+  .notice-body b{color:#F1E4C9;font-weight:500;}
+  .notice-list{margin-top:14px;display:flex;flex-direction:column;gap:9px;}
+  .notice-list div{
+    display:flex;gap:9px;font-size:12px;line-height:1.9;color:var(--muted);letter-spacing:.03em;
+  }
+  .notice-list em{
+    flex:none;width:3px;height:3px;border-radius:50%;background:var(--gold);
+    margin-top:9px;display:block;
+  }
+
+  /* ===== 结尾 ===== */
+  .final{
+    position:relative;
+    min-height:86svh;
+    display:flex;flex-direction:column;align-items:center;justify-content:center;
+    text-align:center;
+    padding:70px 34px calc(52px + env(safe-area-inset-bottom));
+    overflow:hidden;
+    background:#040A18;
+  }
+  .final-bg{
+    position:absolute;inset:0;
+    background-image:url("assets/bg.jpg");
+    background-size:cover;background-position:center 78%;
+    opacity:.5;
+  }
+  .final-veil{
+    position:absolute;inset:0;
+    background:linear-gradient(180deg,#040B1C 0%,rgba(4,10,24,.62) 45%,rgba(4,10,24,.9) 100%);
+  }
+  .final-inner{position:relative;z-index:2;}
+  .final-title{
+    font-family:"Noto Serif SC",serif;font-weight:900;
+    font-size:clamp(22px,6.6vw,28px);letter-spacing:.16em;line-height:1.7;
+    background:linear-gradient(180deg,#FFFFFF,#DDBE85);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .final-sub{
+    margin-top:14px;font-size:12.5px;letter-spacing:.2em;color:#B9C9E1;line-height:2;
+  }
+  .final-seal{
+    margin:32px auto 0;
+    width:74px;height:74px;border:1px solid rgba(227,198,143,.5);border-radius:50%;
+    display:flex;align-items:center;justify-content:center;flex-direction:column;gap:2px;
+    font-family:"Noto Serif SC",serif;color:var(--gold);font-size:9px;letter-spacing:.14em;
+    position:relative;
+  }
+  .final-seal::after{
+    content:"";position:absolute;inset:5px;border:1px solid rgba(227,198,143,.22);border-radius:50%;
+  }
+  .final-seal span{font-size:15px;letter-spacing:.06em;}
+  .final-foot{
+    position:relative;z-index:2;margin-top:auto;padding-top:46px;
+    font-size:10.5px;letter-spacing:.28em;color:rgba(157,176,203,.75);
+  }
+
+  /* ===== 入场动画 ===== */
+  .rv{opacity:0;transform:translateY(26px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1);}
+  .rv.in{opacity:1;transform:none;}
+  .d1{transition-delay:.10s}.d2{transition-delay:.22s}.d3{transition-delay:.34s}
+  .d4{transition-delay:.46s}.d5{transition-delay:.58s}.d6{transition-delay:.70s}
+
+  /* 顶部细线光效 */
+  .glow-line{
+    position:absolute;left:0;right:0;height:1px;
+    background:linear-gradient(90deg,transparent,rgba(227,198,143,.55),transparent);
+  }
+</style>
+</head>
+<body>
+<div class="stage">
+
+  <!-- ===== 视图：封面 ===== -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-veil"></div>
+
+    <div class="hero-inner">
+      <div class="badge rv d1"><i></i>INVITATION · 邀请函</div>
+
+      <h1 class="slogan rv d2">
+        <span>聚力集采</span>
+        <span>共赢未来</span>
+      </h1>
+
+      <div class="slogan-line rv d3"><i></i><b></b><i></i></div>
+
+      <div class="event-title rv d4">
+        航空标准件集中采购<br>及服务框架协议签约仪式
+      </div>
+
+      <div class="event-meta rv d5">
+        <span>2026.12.09　10:30</span>
+        <span>中国 · 珠海</span>
+      </div>
+    </div>
+
+    <div class="hero-foot rv d6">
+      <div class="scroll-hint"><em></em>向下查看详情</div>
+    </div>
+  </section>
+
+  <!-- ===== 视图：邀请正文 ===== -->
+  <section class="sec letter">
+    <div class="watermark serif">邀</div>
+    <div class="kicker rv">The Invitation</div>
+    <h2 class="sec-title rv d1">诚 挚 邀 请<small>LETTER OF INVITATION</small></h2>
+    <div class="hair rv d1"></div>
+
+    <div class="letter-body">
+      <p class="lead rv d2">尊敬的领导、各位嘉宾：</p>
+      <p class="rv d3">　　为深化航空标准件供应链协同，共建稳定、高效、共赢的集中采购与服务体系，公司定于 <strong>2026 年 12 月 9 日 10:30</strong> 在 <strong>中航科创（珠海）有限公司</strong> 举办 <strong>“航空标准件集中采购及服务框架协议签约仪式”</strong>。</p>
+      <p class="rv d4">　　谨此诚邀您莅临现场，与我们一同见证合作启航，共赴新程。</p>
+    </div>
+
+    <div class="sign rv d5">
+      <b>敬 邀</b>
+      二〇二六年十二月
+    </div>
+  </section>
+
+  <!-- ===== 视图：议程 ===== -->
+  <section class="sec agenda">
+    <div class="kicker rv">Agenda</div>
+    <h2 class="sec-title rv d1">活 动 议 程<small>AGENDA · 2026.12.09</small></h2>
+    <div class="hair rv d1"></div>
+
+    <div class="timeline">
+      <div class="tl-item rv d2">
+        <span class="tl-dot"></span>
+        <div class="tl-time">10:30 <small>签到</small></div>
+        <div class="tl-name">嘉宾签到 · 迎宾交流</div>
+        <div class="tl-desc">请先在保安厅出示本邀请函，再到六楼大会议室门口完成签到</div>
+      </div>
+      <div class="tl-item rv d3">
+        <span class="tl-dot"></span>
+        <div class="tl-time">11:00 <small>会议</small></div>
+        <div class="tl-name">签约仪式正式开始</div>
+        <div class="tl-desc">领导致辞 · 嘉宾发言 · 完成签约</div>
+      </div>
+      <div class="tl-item rv d4">
+        <span class="tl-dot"></span>
+        <div class="tl-time">12:00 <small>午餐</small></div>
+        <div class="tl-name">工作午餐</div>
+        <div class="tl-desc">随行人员（含司机）用餐请提前与对接人沟通</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 视图：参会指引 ===== -->
+  <section class="sec info">
+    <div class="kicker rv">Venue &amp; Notes</div>
+    <h2 class="sec-title rv d1">参 会 指 引<small>ARRIVAL INFORMATION</small></h2>
+    <div class="hair rv d1"></div>
+
+    <div class="info-list">
+      <div class="info-row rv d2">
+        <div class="info-k">会议地点</div>
+        <div class="info-v">
+          <b>中航科创（珠海）有限公司 六楼大会议室</b>
+          <span class="dim">导航地址：珠海市香洲区宝成路 222 号</span>
+        </div>
+      </div>
+      <div class="info-row rv d3">
+        <div class="info-k">着装参考</div>
+        <div class="info-v">白衬衣、西装外套、西裤，不系领带</div>
+      </div>
+      <div class="info-row rv d3">
+        <div class="info-k">车辆安排</div>
+        <div class="info-v">车辆进入园区后，请留意停车指引有序停放</div>
+      </div>
+      <div class="info-row rv d4">
+        <div class="info-k">随行用餐</div>
+        <div class="info-v">与会代表随行人员（含司机）用餐，请提前与对接人沟通</div>
+      </div>
+      <div class="info-row rv d5">
+        <div class="info-k">天气提示</div>
+        <div class="info-v">
+          <div class="weather">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#E3C68F" stroke-width="1.5" stroke-linecap="round"><path d="M7 15a4 4 0 0 1 .6-7.96A5.5 5.5 0 0 1 18.2 9.2 3.4 3.4 0 0 1 17.6 15H7Z"/><path d="M8.5 18v1.6M12.5 18v2.4M16.5 18v1.6"/></svg>
+            <span>9 日 17℃ — 23℃　中雨转雷阵雨</span>
+          </div>
+          <div style="margin-top:8px;">请记得带上雨具，路上注意安全</div>
+        </div>
+      </div>
+      <div class="info-row rv d5">
+        <div class="info-k">会务联系</div>
+        <div class="info-v">
+          <a class="contact" href="tel:13703686663">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#E3C68F" stroke-width="1.6" stroke-linecap="round"><path d="M6.5 3.5h3l1.5 4-2 1.5a11 11 0 0 0 5 5l1.5-2 4 1.5v3A2.5 2.5 0 0 1 17 19C10.4 18.6 5.4 13.6 5 7a2.5 2.5 0 0 1 1.5-3.5Z"/></svg>
+            <span class="cname">戴思远</span><span class="cphone">137 0368 6663</span>
+          </a>
+          <a class="contact" href="tel:15875607619">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#E3C68F" stroke-width="1.6" stroke-linecap="round"><path d="M6.5 3.5h3l1.5 4-2 1.5a11 11 0 0 0 5 5l1.5-2 4 1.5v3A2.5 2.5 0 0 1 17 19C10.4 18.6 5.4 13.6 5 7a2.5 2.5 0 0 1 1.5-3.5Z"/></svg>
+            <span class="cname">刘吉昌</span><span class="cphone">158 7560 7619</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 视图：入园提示 ===== -->
+  <section class="sec notice">
+    <div class="notice-card rv">
+      <div class="notice-head"><i>!</i>入 园 与 签 到 提 示</div>
+      <div class="notice-body">
+        本函为公司正式发出的电子邀请函，<b>可凭此函（电子版或截图）作为外来访客进入园区的身份核验凭证</b>，入园及签到时请向安保或会务人员出示。
+      </div>
+      <div class="notice-list">
+        <div><em></em><span>请随身携带本人有效身份证件，以便现场核验</span></div>
+        <div><em></em><span>建议提前 30 分钟抵达，预留登记与安检时间</span></div>
+        <div><em></em><span>函件仅限本人使用，请勿转借他人</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 视图：结尾 ===== -->
+  <section class="final">
+    <div class="final-bg"></div>
+    <div class="final-veil"></div>
+
+    <div class="final-inner">
+      <div class="final-title rv">期待与您相聚珠海</div>
+      <div class="final-sub rv d1">共启航空标准件集采新篇</div>
+      <div class="final-seal rv d2"><span>诚</span>邀 莅 临</div>
+    </div>
+
+    <div class="final-foot rv d3">2026.12.09　中国 · 珠海</div>
+  </section>
+
+</div>
+
+<script>
+(function(){
+  var items = document.querySelectorAll('.rv');
+  if(!('IntersectionObserver' in window)){
+    items.forEach(function(el){el.classList.add('in');});
+    return;
+  }
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){
+        e.target.classList.add('in');
+        io.unobserve(e.target);
+      }
+    });
+  },{threshold:0.12, rootMargin:'0px 0px -8% 0px'});
+  items.forEach(function(el){io.observe(el);});
+  // 首屏立即可见元素
+  window.addEventListener('load',function(){
+    document.querySelectorAll('.hero .rv').forEach(function(el){el.classList.add('in');});
+  });
+})();
+</script>
+</body>
+</html>
